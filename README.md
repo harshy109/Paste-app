@@ -55,5 +55,3 @@ Intern | Web Developer | Backend Learner
 Connect on [LinkedIn](https://www.linkedin.com/in/harshita-salvi-36916b288/)
 
 ---
-
-Once you upload your screenshots, I’ll format and embed them for you. Want me to add a “Contributing” or “Future Improvements” section too?
